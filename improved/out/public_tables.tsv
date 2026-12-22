@@ -1,0 +1,33 @@
+technology	measure	public_table_percent	figure1_percent
+automated guided vehicles	use, firms	0.87	0.8
+automated guided vehicles	use, by employment	6.0	2.5
+automated guided vehicles	testing, firms	0.2	0.2
+automated guided vehicles	testing, by employment	1.15	1.2
+automated guided vehicles	use, firms, Don't Know kept in the denominator	0.72	
+automated guided vehicles	Don't Know, percent of firms	17.38	
+machine learning	use, firms	2.85	2.9
+machine learning	use, by employment	11.95	8.5
+machine learning	testing, firms	0.66	0.9
+machine learning	testing, by employment	4.31	4.3
+machine learning	use, firms, Don't Know kept in the denominator	2.34	
+machine learning	Don't Know, percent of firms	17.8	
+machine vision	use, firms	1.8	1.8
+machine vision	use, by employment	9.0	5.1
+machine vision	testing, firms	0.35	0.4
+machine vision	testing, by employment	2.34	2.1
+machine vision	use, firms, Don't Know kept in the denominator	1.48	
+machine vision	Don't Know, percent of firms	17.61	
+natural language processing	use, firms	1.25	1.3
+natural language processing	use, by employment	8.56	5.6
+natural language processing	testing, firms	0.37	0.5
+natural language processing	testing, by employment	2.12	2.3
+natural language processing	use, firms, Don't Know kept in the denominator	1.03	
+natural language processing	Don't Know, percent of firms	17.52	
+voice recognition	use, firms	2.48	2.5
+voice recognition	use, by employment	10.67	9.6
+voice recognition	testing, firms	0.66	0.2
+voice recognition	testing, by employment	3.54	3.0
+voice recognition	use, firms, Don't Know kept in the denominator	2.07	
+voice recognition	Don't Know, percent of firms	16.62	
+any of the five, bounds only	use, firms	2.85 to 9.25	5.8
+any of the five, bounds only	use, by employment	11.95 to 46.18	18.2

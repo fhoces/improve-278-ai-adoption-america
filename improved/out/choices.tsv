@@ -1,0 +1,13 @@
+choice	options	chosen	why	place in the paper
+S1 baseline sample	any; all	any	closest to the paper's rule that answers are not wholly missing or unknown; default of the plan	article Section 3.1; WP PDF p. 14
+S2 denominator of any use	complete; any_answered	complete	the note of Figure 1 leaves out Don't Know and missing; default of the plan	note of Figure 1; Section 3.3
+S3 answers that count as use	fixed	the three In use answers	stated in the paper	note of Figure 1
+S4 firms the weights refer to	linked; baseline; supplied	linked	CHANGED from the plan's default (baseline): Table 1 prints 4,050,000 weighted firms for the baseline sample and 5,180,000 for the linked one	endnote 9; Table 1
+S5 rule of Table 3	before scaling; two readings of scaled up	all three written out	the note can be read two ways; not the main number	note of Table 3
+S6 empty strata	fixed	left out and counted	not treated in the paper; default of the plan	none
+S7 firms that test one item and do not know another	same_base; observed	same_base	new; both rates of a box then share a denominator; not the main number	Section 3.3; Figure 1
+S8 zero employment in the LBD	drop; smallest	drop	new; the size classes start at one employee	endnote 9
+S9 size and age classes	release that ends in 2014; 2023 release	12 sizes of the older release, 12 ages	only the older release has 12 size classes	endnote 9; Census files bds_f_sz_release.csv and bds2023_sec_fa_fz.csv
+S9b left-censored age class without a column	41 or more; 42 or more	41 or more	2017 less 1976, the first year of the LBD	endnote 15
+S10 note of Table 1, columns 2 to 4	as printed; columns 3 to 5	columns 3 to 5	the baseline sample is not limited to young firms in Section 3.1, and its mean age shows none	note of Table 1; Section 3.1
+S11 sector of a firm with several	largest payroll; the LBD's own firm sector	left to the holder of the data	added in the second check: endnote 9 does not say; the note of Table 3 takes the largest payroll, then the most employment	endnote 9; note of Table 3

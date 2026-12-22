@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pdf
+*.zip
+improved/inputs/*
+!improved/inputs/SOURCES.tsv
+improved/test/fixture/
+improved/results/

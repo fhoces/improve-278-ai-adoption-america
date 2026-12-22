@@ -1,0 +1,7 @@
+file	address	bytes	sha256	used for
+ABS 2018, table 3C, business technologies by employment size	https://www2.census.gov/programs-surveys/abs/tables/2018/abs17_table3c_businesstech_empsize.xlsx	31440	102baac60903d4c06ff9662eee271724c8a70c8549bde39c1f7afa31c798a76c	public_tables.py; list of answers
+BDS 2023, firms by sector, age and size	https://www2.census.gov/programs-surveys/bds/tables/time-series/2023/bds2023_sec_fa_fz.csv	12606118	c4790ccdf964788a8bbc8404349df69db2a7457f8784411a39ddb228dedfbabd	public_tables.py; sectors and age classes
+BDS 2023, national totals	https://www2.census.gov/programs-surveys/bds/tables/time-series/2023/bds2023.csv	9038	1278adb3a89d6d16950f8bdd0097de2dd9545934bd3f969bb86fa6057b430978	public_tables.py
+BDS release that ends in 2014, firm size	https://www2.census.gov/ces/bds/firm/bds_f_sz_release.csv	72959	db3da85155b872acff3c7482896c2aa18c847c451ebc52d40a114d7e2ee61cf8	the 12 size classes
+BDS release that ends in 2014, firm age	https://www2.census.gov/ces/bds/firm/bds_f_age_release.csv	57762	9f65e835432fc6ac8eb15221289db5596438ac45cae0fa6370b1220787e6f719	the 12 age classes
+Methodology of the 2018 ABS technology tables (web page, read 22 December 2026)	https://www.census.gov/programs-surveys/abs/technical-documentation/methodology.2018.html	337282	44adebfbd67af27303e3bc254c76c566c8935fe7278949aaeb7a8232c4fae499	which firms the public tables leave out; the page can change

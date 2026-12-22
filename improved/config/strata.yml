@@ -1,0 +1,10 @@
+# The strata of footnote 9: 19 sectors by 12 firm size groups by 12 firm age groups "used in the BDS".
+# Classes read in public Census files, 22 December 2026:
+#   sectors and ages: bds2023_sec_fa_fz.csv (2023 release)
+#   sizes: bds_f_sz_release.csv (release that ends in 2014). It has 12 size classes. The 2023 release has only 10
+#   (it joins 20 to 49 with 50 to 99, and 100 to 249 with 250 to 499), so the paper's 12 fit the older release.
+sectors: ["11", "21", "22", "23", "31-33", "42", "44-45", "48-49", "51", "52", "53", "54", "55", "56", "61", "62", "71",
+          "72", "81"]
+size_lower_bounds: [1, 5, 10, 20, 50, 100, 250, 500, 1000, 2500, 5000, 10000]
+age_lower_bounds: [0, 1, 2, 3, 4, 5, 6, 11, 16, 21, 26]   # 11 classes; the 12th is "Left Censored"
+left_censored_from_age: 41     # used only without a left_censored column: the LBD starts in 1976, and 2017 - 1976 = 41

@@ -1,0 +1,20 @@
+check	computed	printed	result	note
+any of five between the bounds: use, firms	2.9 to 9.3	5.8	agrees	
+any of five between the bounds: use, by employment	9.6 to 31.3	18.2	agrees	
+any of five between the bounds: testing, firms	0.0 to 2.2	1.1	agrees	no lower bound: a firm that tests one technology and uses another is not in 'any test'
+any of five between the bounds: testing, by employment	0.0 to 12.9	2.0	agrees	no lower bound: a firm that tests one technology and uses another is not in 'any test'
+'any test' by employment is below testing of machine learning alone	4.3	2.0	information	possible only if firms that use another of the five are taken out of 'any test', as Section 3.3 says
+lowest and highest use rate, Section 3.2	0.8 and 2.9	0.8 and 2.9	agrees	
+every testing rate below 1 percent, Section 3.2	0.9	less than 1	agrees	
+mean of Table 3 against Figure 1, percent	5.8	0.058	agrees	printed under two samples and two denominator rules
+response rate, Section 3.1 count	68.6	69	agrees	
+response rate, Appendix B count of the working paper	69.4	69	agrees	583,000 and 590,000 respondents both give 69
+average weight, linked and baseline samples (Table 1)	9.04 and 9.06	equal under one weight per firm	agrees	weights computed on the baseline sample itself would bring its total back to about 5,180,000
+baseline firms left out of the linked sample	126000		information	
+weighted adopters implied by 5.8 percent of the baseline total	234900		information	an upper value if some baseline firms are outside the denominator
+firms using machine learning alone (bars), percent of the linked sample	2.57	2 for any AI use	DIFFERS	14,700 firms in the bars; Section 3.2 says that 2 percent of the linked sample used any AI
+most firms that can use AI or robotics (Figure 4 note), percent of the linked sample	5.93		information	about 34,000 firms; an upper bound on the unweighted share using any AI
+AI users by Section 3.5 (1.3 percent use robotics, 57.5 percent of these use AI) and Figure 4, percent of the linked sample	5.4	2 for any AI use	information	34,000 less the robotics users without AI; holds only if both shares are unweighted, which the paper does not say
+testing of voice recognition: percent printed per 1,000 firms in its bar, against the other nine rates of Figure 1	0.06 against 0.19 to 0.25	0.2	DIFFERS	0.2 percent does not fit about 3,400 firms in the bar; the public table gives 0.66
+firms implied by 5.8 percent at the same ratio (0.19 to 0.21 for use), percent of the linked sample	about 5	2 for any AI use	information	a rough figure: it takes any use to need the same average weight
+abstract: fewer than 6 percent, just over 18 percent	5.8 and 18.2	6 and 18	agrees	

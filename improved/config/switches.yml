@@ -1,0 +1,6 @@
+# One line per choice the paper leaves open. Reasons and other readings: switches.md
+s1_baseline: any               # any | all
+s2_denominator: complete       # complete | any_answered
+s4_weights: linked             # linked | baseline | supplied
+s7_partial_testing: same_base  # same_base | observed
+s8_zero_employment: drop       # drop | smallest

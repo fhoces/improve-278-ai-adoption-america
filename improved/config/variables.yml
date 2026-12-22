@@ -1,0 +1,29 @@
+# Names and answer codes of the confidential files. They are not public. Replace every FILL_IN before a run:
+# the program stops while one is left. The meanings of the answers are from the Census Bureau's public table 3C of the
+# 2018 ABS digital technology module; the codes that stand for them in the microdata are unknown.
+files:
+  abs: FILL_IN                 # 2018 ABS, one row per responding firm (csv, parquet or Stata .dta)
+  lbd: FILL_IN                 # 2017 LBD, one row per firm: every employer firm, not only those surveyed
+abs:
+  firm_id: FILL_IN
+  items:                       # the five AI-related technologies (Table 2 of the paper)
+    automated_guided_vehicles: FILL_IN
+    machine_learning: FILL_IN
+    machine_vision: FILL_IN
+    natural_language: FILL_IN
+    voice_recognition: FILL_IN
+  answers:                     # a list of codes for each answer; a blank or any code not listed is reported
+    no_use: [FILL_IN]
+    testing: [FILL_IN]         # Testing but not using in production or service
+    use_low: [FILL_IN]         # In use for less than 5% of production or service
+    use_mid: [FILL_IN]         # In use for between 5%-25% of production or service
+    use_high: [FILL_IN]        # In use for more than 25% of production or service
+    dont_know: [FILL_IN]
+    missing: []                # codes for "not answered", if any; blanks are always missing
+lbd:
+  firm_id: FILL_IN             # same identifier as in the ABS file
+  employment: FILL_IN          # firm employment
+  age: FILL_IN                 # firm age in years
+  sector: FILL_IN              # one two-digit NAICS sector per firm, written as in strata.yml (several sectors: see README.md)
+  left_censored: null          # optional 0/1 column: the firm already existed in the first year of the LBD (its age may be blank)
+  supplied_weight: null        # optional weight column, needed only with s4_weights: supplied
