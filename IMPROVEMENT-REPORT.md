@@ -5,8 +5,8 @@
 | Study | AI Adoption in America: Who, What, and Where |
 | Authors | Kristina McElheran, J. Frank Li, Erik Brynjolfsson, Zachary Kroff, Emin Dinlersoz, Lucia Foster and Nikolas Zolas, 2024 |
 | Version used | Journal of Economics & Management Strategy 33(2), https://doi.org/10.1111/jems.12576, and NBER Working Paper 31788 (October 2023), http://www.nber.org/papers/w31788. The census score was given on the working paper |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written by the census project, never run on the study's data, which are confidential; mark "our code" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written by the census project, never run on the study's data, which are confidential; mark "our code" |
 | Date | 22 December 2026 |
 | Done by | Claude Opus 5.6 (searches, code, checks, report), from a plan written by Claude Fable 5.2 on 20 November 2026, under the census project's improvement protocol. A second agent (Claude Opus 5.6) checked and corrected the work on the same day |
 | Cost | 5.01 dollars at API list prices: 2.59 for the searches, the code and its checks and 2.42 for the second check, both of 22 December |
@@ -15,7 +15,7 @@
 The paper measures how many US firms used AI in 2017. Its main result is that 5.8 percent of firms used at least one of five
 AI-related technologies (18.2 percent when firms are weighted by employment). The authors published no code, and the data are
 confidential. This work adds Python code from the two confidential files to that share. The code has never been run on them,
-so it has not reproduced the 5.8 percent. The study moves from 3 to 4 of 7: code now exists, but nobody outside a research
+so it has not reproduced the 5.8 percent. The study moves from 2 to 3 of 6: code now exists, but nobody outside a research
 data center can run it to the result.
 
 ## 2. What the authors published
